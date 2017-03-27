@@ -4,4 +4,4 @@ This system is designed to teach about the various trees, grass species, and rep
 ---
 **Requirements**
 # Use Case Model
-![alt text](https://github.com/falsabhan/D.Eco/blob/master/Use%20Case%20Model.jpg)
+![Use Case Model](https://github.com/falsabhan/D.Eco/blob/master/design/Use%20Case%20Model.jpg)
