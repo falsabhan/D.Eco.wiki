@@ -1,1 +1,4 @@
-Welcome to the D.Eco wiki!
+# Welcome to the D.Eco wiki!
+
+
+[System Inception](https://github.com/falsabhan/D.Eco/wiki/System-Inception)
