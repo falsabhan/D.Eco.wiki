@@ -28,8 +28,9 @@ Manage Repurposed Pieces | A *D.Eco Admin* adds, deletes, or edit information ab
 Manage Grass | A *D.Eco Admin* adds, deletes, or edit information about grasses.
 Manage Trees | A *D.Eco Admin* adds, deletes, or edit information about trees.
 ### Technology Plan
-**Technology** | **Experience**
---- | ---
+#### Technology                                             Experience Rating
+
+
 
 
 
