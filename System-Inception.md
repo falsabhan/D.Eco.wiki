@@ -109,13 +109,13 @@ Total Object Points | | 160 | Total object points for the project.
 + Effort Estimate in person months (PM) (PM = 32)
   * Effort(PM) = 159/5 = 31.8 person months
 + Effort in Calendar Schedule
-  * Fisa @ 8 hours per week
-  * Kylie @ 8 hours per week
-  * Cory @ 8 hours per week
-  * Morgan @ 8 hours per week
-  * Cyler @ 8 hours per week
-  * Bijan @ 8 hours per week
-  * 192 hours (48x8) per month on the project
+  * Fisal @ 4 hours per week
+  * Kylie @ 4 hours per week
+  * Cory @ 4 hours per week
+  * Morgan @ 4 hours per week
+  * Cyler @ 4 hours per week
+  * Bijan @ 4 hours per week
+  * 192 hours (48x4) per month on the project
   * 26.3 months - (159 hours/person month x 31.8 person months)/192 hours/month
 ----------------------------------------------------------------------------------
 
