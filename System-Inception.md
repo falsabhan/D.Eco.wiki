@@ -4,7 +4,7 @@ This system is designed to teach about the various trees, grass species, and rep
 # Requirements
 ## Use Case Model
 ![Use Case Model](https://github.com/falsabhan/D.Eco/blob/master/design/Use%20Case%20Model.jpg)
-### Actor Details
+## Actor Details
 Actor | Description
 --- | ---
 Drury Visitor | A Drury Visitor is a person who uses the app to explore Drury’s buildings, grasses, and trees.
