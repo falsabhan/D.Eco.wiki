@@ -4,6 +4,7 @@ This system is designed to teach about the various trees, grass species, and rep
 # Requirements
 ## Use Case Model
 ![Use Case Model](https://github.com/falsabhan/D.Eco/blob/master/design/Use%20Case%20Model.jpg)
+----
 ## Actor Details
 Actor | Description
 --- | ---
