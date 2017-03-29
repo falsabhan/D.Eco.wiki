@@ -97,6 +97,32 @@ Server Modules | 4@10 | 40 | Data server for all 4 Map Modules.
 Total Object Points | | 160 | Total object points for the project.
 ---
 
+## Effort Estimate Assumptions 
+
++ Productivity (PROD)
+  * PROD estimate is very low (5)
+  * PROD = 160 NOP / 32 person months
+  * PM = 8hr x 1 week x 4 weeks
+  * Justification: students
++ Some code reuse is anticipated so adjusted effort = NOP
+  * NOP = (160 Obj pts x (100-0.1)) / 100 = 159.8
++ Effort Estimate in person months (PM) (PM = 32)
+  * Effort(PM) = 159/5 = 31.8 person months
++ Effort in Calendar Schedule
+  * Fisa @ 8 hours per week
+  * Kylie @ 8 hours per week
+  * Cory @ 8 hours per week
+  * Morgan @ 8 hours per week
+  * Cyler @ 8 hours per week
+  * Bijan @ 8 hours per week
+  * 192 hours (48x8) per month on the project
+  * 26.3 months - (159 hours/person month x 31.8 person months)/192 hours/month
+----------------------------------------------------------------------------------
+
+## Initial Architecture
+
+![Initial Architecture](https://github.com/falsabhan/D.Eco/blob/master/design/Use%20Case%20Model.jpg)
+
 
 
 
