@@ -52,7 +52,7 @@ Iconic Framework | none
 PHP | Small Scale
 Microsoft ASP.NET | none
 
-##Risk Analysis
+## Risk Analysis
 
 Risk | Mitigation
 -----|-----------
