@@ -4,19 +4,17 @@ This system is designed to teach about the various trees, grass species, and rep
 ---
 # Requirements
 ---
-### Use Case Model
+## Use Case Model
 ---
 ![Use Case Model](https://github.com/falsabhan/D.Eco/blob/master/design/Use%20Case%20Model.jpg)
 ### Actor Details
----
 Actor | Description
 --- | ---
 Drury Visitor | A Drury Visitor is a person who uses the app to explore Drury’s buildings, grasses, and trees.
 D.Eco Admin | A D.Eco admin is a person who can manage (add, delete) the building, grass, and tree information.
 ---
 
-### Use Case Details
----
+## Use Case Details
 Use Case | Description
 --- | ---
 View Campus | A *Drury Visitor* looks at the campus map, which contains options to look at trees, buildings, or repurposes pieces, or grass. In addition, they can see their current location.
@@ -33,8 +31,7 @@ Manage Repurposed Pieces | A *D.Eco Admin* adds, deletes, or edit information ab
 Manage Grass | A *D.Eco Admin* adds, deletes, or edit information about grasses.
 Manage Trees | A *D.Eco Admin* adds, deletes, or edit information about trees.
 ---
-### Technology Plan
----
+## Technology Plan
 **Technology** | **Experience Rating**
 --- | ---
 **Phone App technologies** | 
@@ -61,7 +58,6 @@ Microsoft ASP.NET | none
 ---
 
 ## Risk Analysis
----
 Risk | Mitigation
 -----|-----------
 No experience with IOS development | Schedule time and work through tutorials
@@ -73,8 +69,7 @@ Limited information on expected product | Walkthroughs with end users
 Limited time to finish product | Manage time efficiently
 ---
 
-### Effort Esitmate
----
+## Effort Esitmate
 **Screen/Report** | **Complexity** | **Obj Points** | **Notes** 
 ------------------|----------------|----------------|-------------------
 View Campus | 1 | 1 | Screen will be constructed by reading Drury location from the data source.
