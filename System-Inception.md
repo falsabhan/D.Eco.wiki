@@ -121,7 +121,7 @@ Total Object Points | | 160 | Total object points for the project.
 
 ## Initial Architecture
 
-![Initial Architecture](https://github.com/falsabhan/D.Eco/blob/master/design/Use%20Case%20Model.jpg)
+![Initial Architecture](https://github.com/falsabhan/D.Eco/blob/master/design/intial_arch.png)
 
 
 
