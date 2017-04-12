@@ -3,7 +3,7 @@ This system is designed to teach about the various trees, grass species, and rep
 ---
 # Requirements
 ## Use Case Model
-![Use Case Model](https://github.com/falsabhan/D.Eco/blob/master/design/Use%20Case%20Model.jpg)
+![Use Case Model](https://github.com/falsabhan/D.Eco/blob/master/design/UseCaseVer2.jpg)
 ----
 ## Actor Details
 Actor | Description
@@ -15,19 +15,21 @@ D.Eco Admin | A D.Eco admin is a person who can manage (add, delete) the buildin
 ## Use Case Details
 Use Case | Description
 --- | ---
-View Campus | A *Drury Visitor* looks at the campus map, which contains options to look at trees, buildings, or repurposes pieces, or grass. In addition, they can see their current location.
-Take 21 Tree Tour | A *Drury Visitor* views trees on map and is able to see their current location. In addition, they can click on specific trees.
-Access Menu | A *Drury Visitor* can select which tour they want to take (tree, repurposed pieces, grass or building).
-Take Building Tour | A *Drury Visitor* views buildings on the campus map and is able to see their name and information about the building.
-Take Grass Tour | A *Drury Visitor* looks at different species located on campus and is able to see information about the species.
-Take Repurposed Pieces Tour | A *Drury Visitor* looks at the different pieces on campus and can click on more information about the pieces.
-Read About Trees | A *Drury Visitor* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked.
-Read About Repurposed Pieces | A *Drury Visitor* reads detailed information about specific repurposed piece clicked.
-Read About Grass | A *Drury Visitor* reads detailed information about specific grass clicked.
-Search Trees Species | A *Drury Visitor* uses a search bar to look for specific species on Drury’s campus.
-Manage Repurposed Pieces | A *D.Eco Admin* adds, deletes, or edit information about repurposed places.
-Manage Grass | A *D.Eco Admin* adds, deletes, or edit information about grasses.
-Manage Trees | A *D.Eco Admin* adds, deletes, or edit information about trees.
+View Campus | A *User* looks at the campus map, which contains options to look at trees, buildings, or repurposes pieces, or grass. In addition, they can see their current location.
+Take 21 Tree Tour | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees. (Subcase of Access Menu)
+Access Menu | A *User* can select which tour they want to take (tree, repurposed pieces, grass or building).
+Take Building Tour | A *User* views buildings on the campus map and is able to see their name and information about the building. (Subcase of Access Menu)
+Take Sustainable Landscaping Tour | A *User* looks at different sustained landscapes located on campus and is able to see information about them. (Subcase of Access Menu)
+Take Relocated Pieces Tour | A *User* looks at the different pieces on campus and can click on more information about the pieces. (Subcase of Access Menu)
+Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked. (Subcase of Take 21 Tree Tour)
+Read About Buildings | A *User* reads detailed information about specific buildings clicked. (Subcase of Take Building Tour)
+Read About Relocated Pieces | A *User* reads detailed information about specific relocated piece clicked. (Subcase of Take Relocated Pieces Tour)
+Read About Sustainable Landscaping | A *User* reads detailed information about specific sustainable landscaping clicked. (Subcase of Take Sustainable Landscaping Tour)
+Search Trees Species | A *User* uses a search bar to look for specific species on Drury’s campus. (Subcase of Take 21 Tree Tour)
+Manage Relocated Pieces | A *D.Eco Admin* adds, deletes, or edit information about relocated pieces.
+Manage Sustainable Landscaping | A *D.Eco Admin* adds, deletes, or edits information about sustainable landscaping.
+Manage Trees | A *D.Eco Admin* adds, deletes, or edits information about trees.
+Manage Buildings | A *D.Eco Admin* adds, deletes, or edits information about buildings.
 ---
 ## Technology Plan
 **Technology** | **Experience Rating**
