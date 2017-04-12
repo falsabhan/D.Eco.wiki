@@ -19,3 +19,13 @@ View Campus | A *User* looks at the campus map, which displays the user's curren
 Take 21 Tree Tour | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees.
 Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked during the 21 Tree Tour.
 ---
+## Risk Analysis
+Risk | Mitigation
+-----|-----------
+No experience with IOS development | Schedule time and work through tutorials
+No experience with Android development | Schedule time and work through tutorials
+Limited experience with app development | Schedule time and work through tutorials
+Team member conflicting schedules | Plan meetings far in advance
+No experience accessing GPS in mobile apps | Schedule time to learn and work through tutorials
+No experience with utilizing Google Maps in mobile apps | Schedule time to learn and work through tutorials
+---
