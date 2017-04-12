@@ -8,14 +8,14 @@ This system is designed to teach about the various trees, grass species, and rep
 ## Actor Details
 Actor | Description
 --- | ---
-Drury Visitor | A Drury Visitor is a person who uses the app to explore Drury’s buildings, grasses, and trees.
+User | A User is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
 D.Eco Admin | A D.Eco admin is a person who can manage (add, delete) the building, grass, and tree information.
 ---
 
 ## Use Case Details
 Use Case | Description
 --- | ---
-View Campus | A *User* looks at the campus map, which contains options to look at trees, buildings, or repurposes pieces, or grass. In addition, they can see their current location.
+View Campus | A *User* looks at the campus map, which contains options to look at trees, buildings, relocated pieces, or grass. In addition, they can see their current location.
 Take 21 Tree Tour | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees. (Subcase of Access Menu)
 Access Menu | A *User* can select which tour they want to take (tree, repurposed pieces, grass or building).
 Take Building Tour | A *User* views buildings on the campus map and is able to see their name and information about the building. (Subcase of Access Menu)
