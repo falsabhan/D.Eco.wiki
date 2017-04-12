@@ -48,6 +48,6 @@ No experience accessing GPS in mobile apps | Schedule time to learn and work thr
 No experience with utilizing Google Maps in mobile apps | Schedule time to learn and work through tutorials
 ---
 
-## Communication Diagram
+## Sequence Diagram
 ![Connection Diagram](https://github.com/falsabhan/D.Eco/blob/4fd0cee782a6aea62f929c4a683421b10180a6f9/D.Eco.wiki/connetion.png)
 ## ______________________________________________________________________
