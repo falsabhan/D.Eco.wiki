@@ -19,6 +19,24 @@ View Campus | A *User* looks at the campus map, which displays the user's curren
 Take 21 Tree Tour | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees.
 Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked during the 21 Tree Tour.
 ---
+
+## Technology Plan
+**Technology** | **Experience Rating**
+--- | ---
+**Phone App technologies** | 
+IOS | Tutorial
+Android | none
+**Map Technologies** | 
+Google Maps | Tutorial
+OpenLayers | none 
+OpenStreetMap | none
+**Application & Web Development** | 
+Java | Small Scale
+Swift | Tutorial
+HTML 5 | Small Scale
+Javascript | Tutorial
+---
+
 ## Risk Analysis
 Risk | Mitigation
 -----|-----------
