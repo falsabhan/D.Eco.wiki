@@ -50,16 +50,28 @@ No experience with utilizing Google Maps in mobile apps | Schedule time to learn
 
 ## Effort Estimate
 
+**Screen/Report** | **Complexity** | **Obj Points** | *Notes**
+--------|---------|--------|--------
+Take 21 Tree Tour | 2 | 2 | Screen...
+View Map | 1 | 1 | Screen...
+Read About Trees | 1 | 1 | Screen...
+View Trees | 2 | 2 | Screen...
+ | | | 
+**3GL Module** | | 
+GPS Tour | 5@10 | 50 | 
+Server Module | 4@10 | 40 | 
+**Total** | | 90 Object points | 
 
+-------------------------------------
 
 + Productivity (PROD)
   * PROD estimate is low (7)
   * Justification: students
 + Some code reuse is anticipated so adjusted effort = NOP
-  * NOP = ((obj pts) x (100 - %reuse)) / 100 
-  * NOP = (96 obj pts x (100-0.1)) / 100 = 59.9
+  * NOP = ((obj pts) x (100 - %reuse)) / 100 = 95.9
+  * NOP = (96 obj pts x (100-0.1)) / 100 
 + Effort Estimate in person months (PM) (PM = 32)
-  * Effort(PM) = 59.9/7 = 13.7 person months
+  * Effort(PM) = 95.9/7 = 13.7 person months
 + Effort in Calendar Schedule
   * Fisal @ 9 hours per week
   * Kylie @ 9 hours per week
