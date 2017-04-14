@@ -68,8 +68,8 @@ Server Module | 4@10 | 40 |
   * PROD estimate is low (7)
   * Justification: students
 + Some code reuse is anticipated so adjusted effort = NOP
-  * NOP = ((obj pts) x (100 - %reuse)) / 100 = 95.9
-  * NOP = (96 obj pts x (100-0.1)) / 100 
+  * NOP = ((obj pts) x (100 - %reuse)) / 100 
+  * NOP = (96 obj pts x (100-0.1)) / 100 = 95.9
 + Effort Estimate in person months (PM) (PM = 32)
   * Effort(PM) = 95.9/7 = 13.7 person months
 + Effort in Calendar Schedule
