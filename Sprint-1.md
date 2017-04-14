@@ -48,6 +48,10 @@ No experience accessing GPS in mobile apps | Schedule time to learn and work thr
 No experience with utilizing Google Maps in mobile apps | Schedule time to learn and work through tutorials
 ---
 
+## Effort Estimate
+
+
+
 + Productivity (PROD)
   * PROD estimate is low (7)
   * Justification: students
