@@ -85,6 +85,6 @@ Server Module | 4@10 | 40 |
   * 10.14 months - (160 hours/person month x 13.7 person months) / 216 hours/month
 ----------------------------------------------------------------------------------
 
-## Sequence Diagram
-![Connection Diagram](https://github.com/falsabhan/D.Eco/blob/4fd0cee782a6aea62f929c4a683421b10180a6f9/D.Eco.wiki/connetion.png)
+## Communications Diagram 
+![Communications Diagram](https://github.com/falsabhan/D.Eco/blob/464063339ab01c1b50f3b583a521195033e822c5/design/%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84.png)
 ## ______________________________________________________________________
