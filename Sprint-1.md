@@ -52,10 +52,10 @@ No experience with utilizing Google Maps in mobile apps | Schedule time to learn
 
 **Screen/Report** | **Complexity** | **Obj Points** | *Notes**
 --------|---------|--------|--------
-Take 21 Tree Tour | 2 | 2 | Screen...
-View Map | 1 | 1 | Screen...
-Read About Trees | 1 | 1 | Screen...
-View Trees | 2 | 2 | Screen...
+Take 21 Tree Tour | 2 | 2 | Screen will be constructed by Drury's location and individual location from the data source.
+View Map | 1 | 1 | Screen will be constructed by reading Drury location from the data source.
+Read About Trees | 1 | 1 | Simple text with some images on screen.
+View Trees | 2 | 2 | Filter specified tree request with information about specified tree.
  | | | 
 **3GL Module** | | 
 GPS Tour | 1@10 | 10 | 
