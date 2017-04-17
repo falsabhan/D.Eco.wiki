@@ -58,8 +58,8 @@ Read About Trees | 1 | 1 | Simple text with some images on screen.
  | | | 
 **3GL Module** | | 
 GPS Tour | 1@10 | 10 | 
-Server Module | 1@10 | 10 | 
-**Total** | | 24 Object points | 
+Server Module | 2@10 | 20 | 
+**Total** | | 34 Object points | 
 
 -------------------------------------
 ## Effort Estimate Assumptions
@@ -69,9 +69,9 @@ Server Module | 1@10 | 10 |
   * Justification: students
 + Some code reuse is anticipated so adjusted effort = NOP
   * NOP = ((obj pts) x (100 - %reuse)) / 100 
-  * NOP = (24 obj pts x (100-0.1)) / 100 = 23.98
+  * NOP = (34 obj pts x (100-0.1)) / 100 = 33.97
 + Effort Estimate in person months (PM) (PM = 32)
-  * Effort(PM) = 23.98/7 = 3.43 person months
+  * Effort(PM) = 33.97/7 = 4.85 person months
 + Effort in Calendar Schedule
   * Fisal @ 9 hours per week
   * Kylie @ 9 hours per week
@@ -81,7 +81,7 @@ Server Module | 1@10 | 10 |
   * Bijan @ 9 hours per week
   * 54 hours total per week
   * 216 hours (54x4) per month on the project
-  * 2.54 months - (160 hours/person month x 3.43 person months) / 216 hours/month
+  * 3.59 months - (160 hours/person month x 4.85 person months) / 216 hours/month
 ----------------------------------------------------------------------------------
 
 ## Communication Diagram 
