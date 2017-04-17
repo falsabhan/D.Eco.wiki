@@ -85,6 +85,6 @@ Server Module | 1@10 | 10 |
   * 2.64 months - (160 hours/person month x 3.56 person months) / 216 hours/month
 ----------------------------------------------------------------------------------
 
-## Communications Diagram 
+## Communication Diagram 
 ![Communications Diagram](https://github.com/falsabhan/D.Eco/blob/464063339ab01c1b50f3b583a521195033e822c5/design/%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84.png)
 ## ______________________________________________________________________
