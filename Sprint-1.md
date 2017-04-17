@@ -55,12 +55,11 @@ No experience with utilizing Google Maps in mobile apps | Schedule time to learn
 Take 21 Tree Tour | 2 | 2 | Screen will be constructed by Drury's location and individual location from the data source.
 View Map | 1 | 1 | Screen will be constructed by reading Drury location from the data source.
 Read About Trees | 1 | 1 | Simple text with some images on screen.
-View Trees | 2 | 2 | Filter specified tree request with information about specified tree.
  | | | 
 **3GL Module** | | 
 GPS Tour | 1@10 | 10 | 
 Server Module | 1@10 | 10 | 
-**Total** | | 25 Object points | 
+**Total** | | 24 Object points | 
 
 -------------------------------------
 ## Effort Estimate Assumptions
@@ -70,9 +69,9 @@ Server Module | 1@10 | 10 |
   * Justification: students
 + Some code reuse is anticipated so adjusted effort = NOP
   * NOP = ((obj pts) x (100 - %reuse)) / 100 
-  * NOP = (25 obj pts x (100-0.1)) / 100 = 24.98
+  * NOP = (24 obj pts x (100-0.1)) / 100 = 23.98
 + Effort Estimate in person months (PM) (PM = 32)
-  * Effort(PM) = 24.98/7 = 3.56 person months
+  * Effort(PM) = 23.98/7 = 3.43 person months
 + Effort in Calendar Schedule
   * Fisal @ 9 hours per week
   * Kylie @ 9 hours per week
@@ -82,7 +81,7 @@ Server Module | 1@10 | 10 |
   * Bijan @ 9 hours per week
   * 54 hours total per week
   * 216 hours (54x4) per month on the project
-  * 2.64 months - (160 hours/person month x 3.56 person months) / 216 hours/month
+  * 2.54 months - (160 hours/person month x 3.43 person months) / 216 hours/month
 ----------------------------------------------------------------------------------
 
 ## Communication Diagram 
