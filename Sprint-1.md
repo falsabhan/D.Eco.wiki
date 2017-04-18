@@ -85,5 +85,5 @@ Server Module | 2@10 | 20 |
 ----------------------------------------------------------------------------------
 
 ## Communication Diagram 
-![Communications Diagram](https://github.com/falsabhan/D.Eco/blob/464063339ab01c1b50f3b583a521195033e822c5/design/%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84.png)
+![Communications Diagram](D.Eco/design/التواصل.png)
 ## ______________________________________________________________________
