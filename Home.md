@@ -1,10 +1,10 @@
 # Welcome to the D.Eco wiki!
 
 
-[System Inception](https://github.com/falsabhan/D.Eco/wiki/System-Inception)
+1. [System Inception](https://github.com/falsabhan/D.Eco/wiki/System-Inception)
 
-[Sprint 1](https://github.com/falsabhan/D.Eco/wiki/Sprint-1)
+2. [Sprint 1](https://github.com/falsabhan/D.Eco/wiki/Sprint-1)
   *[Sprint 1 Inception]()
   *[Sprint 1 Elaboration]()
 
-[Tutorials](https://github.com/falsabhan/D.Eco/wiki/Tutorials)
+3. [Tutorials](https://github.com/falsabhan/D.Eco/wiki/Tutorials)
