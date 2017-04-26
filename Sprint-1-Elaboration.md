@@ -2,8 +2,6 @@ Sprint 1 is designed to create a system that performs application's basic functi
 
 ---
 # Requirements
-
----
 ## Use Case Model
 ![Use Case Model](https://github.com/falsabhan/D.Eco/blob/Sprint1/design/Sprint%201%20Use%20Case%20Diagram.jpg)
 ---
@@ -20,8 +18,6 @@ Take 21 Tree Tour | A *User* views trees on map and is able to see their current
 Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked during the 21 Tree Tour.
 ---
 # Design
-
----
 ## Elaboration Class Diagram
 ![Elaboration Class Diagram](https://github.com/falsabhan/D.Eco/blob/master/design/ElaborationclassDG.png)
 ---
