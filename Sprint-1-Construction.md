@@ -1,1 +1,31 @@
-gf
+Sprint 1 is designed to create a system that performs application's basic functionality. It focuses on getting a sample 21 tree tour to appear on the map with points of interest and the user's GPS location.
+
+---
+# **Requirements**
+### Use Case Model
+![Use Case Model](https://github.com/falsabhan/D.Eco/blob/Sprint1/design/Sprint%201%20Use%20Case%20Diagram.jpg)
+### Actor Details
+Actor | Description
+--- | ---
+Drury Visitor | A Drury Visitor is a person who uses the app to take a tree tour on campus.
+### Use Case Details
+Use Case | Description
+--- | ---
+View Campus | A *User* looks at the campus map, which displays the user's current GPS location and the option to take the 21 Tree Tour.
+Take 21 Tree Tour | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees.
+Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked during the 21 Tree Tour.
+
+Add Sequence Diagram here.
+
+---
+# **Design**
+
+Add Class Design Here
+
+Add User Interface Design Here.
+
+Add Data Design Here.
+
+Add Component and Deployment Design Here.
+
+fin
