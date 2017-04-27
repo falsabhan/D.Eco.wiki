@@ -16,16 +16,21 @@ Take 21 Tree Tour | A *User* views trees on map and is able to see their current
 Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked during the 21 Tree Tour.
 
 Add Sequence Diagram here.
+![Sequence Diagram](url)
 
 ---
 # **Design**
 
 Add Class Design Here
+![Sequence Diagram](url)
 
 Add User Interface Design Here.
+![User Interface Design](url)
 
 Add Data Design Here.
+![Data Design](url)
 
 Add Component and Deployment Design Here.
+![Component and Deployment Design](url)
 
 fin
