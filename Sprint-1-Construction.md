@@ -23,16 +23,18 @@ Add Sequence Diagram here.
 ---
 # **Design**
 
-Add Class Design Here
+###Class Design Diagram
 ![Sequence Diagram](url)
 
-Add User Interface Design Here.
+###User Interface
 ![User Interface Design](https://github.com/falsabhan/D.Eco/blob/master/design/UI%20Tree%20Tour.png)
 ![User Interface Design](https://github.com/falsabhan/D.Eco/blob/master/design/UI%20Read%20Trees.png)
 
-Add Data Design Here.
+###Data Design
+For this sprint, the application will not be using data from any database or server. Information required for the nodes will be hard-coded into the app. 
 ![Data Design](url)
 
+###Component and Deployment Design
 Add Component and Deployment Design Here.
 ![Component and Deployment Design](url)
 
