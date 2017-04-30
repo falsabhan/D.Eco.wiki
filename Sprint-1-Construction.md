@@ -7,7 +7,7 @@ Sprint 1 is designed to create a system that performs application's basic functi
 ### Actor Details
 Actor | Description
 --- | ---
-Drury Visitor | A Drury Visitor is a person who uses the app to take a tree tour on campus.
+User | A User is a person who uses the app to take a tree tour on campus.
 ### Use Case Details
 Use Case | Description
 --- | ---
