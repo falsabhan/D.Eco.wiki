@@ -17,7 +17,6 @@ Read About Trees | A *User* reads detailed information (species, paragraph about
 
 *Note: the use case Take 21 Tree Tour is included for completeness. In this sprint, the functionality of the use case that will be implemented is the link to View Campus function*
 
-Add Sequence Diagram here.
 ![Sequence Diagram](https://github.com/falsabhan/D.Eco/blob/master/design/Sprint1ConstructionSequence.jpg)
 
 ---
@@ -35,6 +34,5 @@ For this sprint, the application will not be using data from any database or ser
 ![Data Design](url)
 
 ### Component and Deployment Design
-Add Component and Deployment Design Here.
-![Component and Deployment Design](url)
+![Component and Deployment Design](https://github.com/falsabhan/D.Eco/blob/master/design/Component%26DeploymentDiagram.png)
 
