@@ -24,7 +24,7 @@ Add Sequence Diagram here.
 # **Design**
 
 ### Class Design Diagram
-![Sequence Diagram](url)
+![Class Diagram](https://github.com/falsabhan/D.Eco/blob/master/design/ConstructionClassDiagram.jpg)
 
 ### User Interface
 ![User Interface Design](https://github.com/falsabhan/D.Eco/blob/master/design/UI%20Tree%20Tour.png)
