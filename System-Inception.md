@@ -3,7 +3,7 @@ This system is designed to teach about the various trees, grass species, and rep
 ---
 # Requirements
 ## Use Case Model
-![Use Case Model](https://github.com/falsabhan/D.Eco/blob/master/design/UseCaseVer2.jpg)
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/System%20Inception/UseCaseVer2.jpg)
 ----
 ## Actor Details
 Actor | Description
@@ -124,7 +124,7 @@ Total Object Points | | 160 | Total object points for the project.
 
 ## Initial Architecture
 
-![Initial Architecture](https://github.com/falsabhan/D.Eco/blob/master/design/intial_arch.png)
+![Initial Architecture](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/System%20Inception/intial_arch.png)
 
 
 
